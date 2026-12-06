@@ -4,6 +4,7 @@ const settings = document.querySelector("#settings");
 const controls = document.querySelector("#preview-settings");
 const previews = document.querySelector("#previews");
 const previewTexts = document.querySelectorAll(".preview-text");
+const sampleText = previewTexts[0].textContent;
 const emptyPreview = document.querySelector("#empty-preview");
 const ranges = [...controls.querySelectorAll("input[type='range']")];
 const compact = matchMedia("(max-width: 590px)");
@@ -19,8 +20,13 @@ function fitBrandSubtitles() {
 
 function updateText() {
   const text = editor.value;
-  editor.dir = text ? "auto" : document.documentElement.dir;
-  for (const preview of previewTexts) preview.textContent = text;
+  const direction = text ? "auto" : document.documentElement.dir;
+  editor.dir = direction;
+  for (const preview of previewTexts) {
+    preview.dir = direction;
+    preview.lang = text ? document.documentElement.lang : "en";
+    preview.textContent = text || sampleText;
+  }
   emptyPreview.hidden = Boolean(text.trim());
   clear.disabled = text.length === 0;
 }
