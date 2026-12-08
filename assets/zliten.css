@@ -1,0 +1,10 @@
+/* Zliten — Libyan Data Diwan */
+@font-face{font-family:'Zliten';src:url('Zliten-Variable.woff2') format('woff2-variations'),url('Zliten-Variable.woff2') format('woff2');font-weight:300 900;font-display:swap}
+/* بديل للمتصفحات القديمة جداً: الأوزان الثابتة */
+@font-face{font-family:'Zliten Static';src:url('Zliten-Light.woff2') format('woff2');font-weight:300;font-display:swap}
+@font-face{font-family:'Zliten Static';src:url('Zliten-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Zliten Static';src:url('Zliten-Medium.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Zliten Static';src:url('Zliten-SemiBold.woff2') format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'Zliten Static';src:url('Zliten-Bold.woff2') format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:'Zliten Static';src:url('Zliten-ExtraBold.woff2') format('woff2');font-weight:800;font-display:swap}
+@font-face{font-family:'Zliten Static';src:url('Zliten-Black.woff2') format('woff2');font-weight:900;font-display:swap}

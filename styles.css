@@ -1,34 +1,6 @@
-@font-face {
-  font-family: Zliten;
-  src: url("./assets/Zliten-Light.woff2") format("woff2");
-  font-weight: 300;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: Zliten;
-  src: url("./assets/Zliten-Regular.woff2") format("woff2");
-  font-weight: 400;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: Zliten;
-  src: url("./assets/Zliten-Medium.woff2") format("woff2");
-  font-weight: 500;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: Zliten;
-  src: url("./assets/Zliten-Bold.woff2") format("woff2");
-  font-weight: 700;
-  font-display: swap;
-}
-
 :root {
   color-scheme: light;
-  font-family: Zliten, Arial, sans-serif;
+  font-family: "Zliten Static", Arial, sans-serif;
   font-synthesis: none;
   --paper: #fbfcfc;
   --stone: #e3e8e8;
@@ -40,6 +12,10 @@
   color: var(--ink);
   background: var(--paper);
   scroll-behavior: smooth;
+}
+
+@supports (font-variation-settings: normal) {
+  :root { font-family: Zliten, "Zliten Static", Arial, sans-serif; }
 }
 
 * { box-sizing: border-box; }
@@ -245,7 +221,10 @@ h2 svg { color: var(--secondary); }
 .preview-card[data-weight="300"] { --weight: 300; }
 .preview-card[data-weight="400"] { --weight: 400; }
 .preview-card[data-weight="500"] { --weight: 500; }
+.preview-card[data-weight="600"] { --weight: 600; }
 .preview-card[data-weight="700"] { --weight: 700; }
+.preview-card[data-weight="800"] { --weight: 800; }
+.preview-card[data-weight="900"] { --weight: 900; }
 
 .preview-text:empty { display: none; }
 .empty-preview { margin-block-start: 8px; color: var(--secondary); font-size: 13px; }
