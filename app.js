@@ -24,7 +24,6 @@ function updateText() {
   editor.dir = direction;
   for (const preview of previewTexts) {
     preview.dir = direction;
-    preview.lang = text ? document.documentElement.lang : "en";
     preview.textContent = text || sampleText;
   }
   emptyPreview.hidden = Boolean(text.trim());
