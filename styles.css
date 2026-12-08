@@ -220,10 +220,7 @@ h2 svg { color: var(--secondary); }
 
 .preview-card[data-weight="300"] { --weight: 300; }
 .preview-card[data-weight="400"] { --weight: 400; }
-.preview-card[data-weight="500"] { --weight: 500; }
-.preview-card[data-weight="600"] { --weight: 600; }
 .preview-card[data-weight="700"] { --weight: 700; }
-.preview-card[data-weight="800"] { --weight: 800; }
 .preview-card[data-weight="900"] { --weight: 900; }
 
 .preview-text:empty { display: none; }
