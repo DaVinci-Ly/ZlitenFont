@@ -92,6 +92,11 @@ for (const panel of glyphPanels) {
     key.type = "button";
     key.className = "glyph-key";
     key.textContent = character;
+    if (character === "د.ل") {
+      key.dir = "rtl";
+      key.setAttribute("aria-label", panel.dataset.dinarLabel);
+      key.title = panel.dataset.dinarLabel;
+    }
     key.addEventListener("click", () => copyGlyph(key));
     panel.append(key);
   }
